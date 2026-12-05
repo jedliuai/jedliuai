@@ -27,8 +27,9 @@ Python · TypeScript · PowerShell · HTML
 ## Links
 
 - Website: https://jedliuai.com
-- Docs: https://docs.jedliuai.com
+- Pharma (international business): https://pharma.jedliuai.com
+- LinkedIn: https://www.linkedin.com/in/jed-liu-pharma/
 - YouTube: https://www.youtube.com/@jedliuai
 - X: https://x.com/Jedliu88
-- Bilibili: https://space.bilibili.com/3690973718645706
+- Bilibili: https://space.bilibili.com/382781125
 - Douyin: https://v.douyin.com/hYYteZCLLKQ/
