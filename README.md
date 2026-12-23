@@ -1,4 +1,4 @@
-# Jed Liu
+# Jed Liu · 杰德Jed
 
 Building AI-native tools for solo creators — agents, media automation, document intelligence.
 
@@ -10,8 +10,10 @@ Building AI-native tools for solo creators — agents, media automation, documen
 - [SUNO-AI-Music-Skills](https://github.com/jedliuai/SUNO-AI-Music-Skills) — Codex-ready SUNO AI music skills: lyrics, Suno style prompts, mixing/mastering and release workflows.
 - [jianying-mcp](https://github.com/jedliuai/jianying-mcp) — Windows 剪映本地 MCP 与 CLI：读取现有草稿、使用缓存内置音效、保留可编辑轨道。
 - [email-first-reply-wins](https://github.com/jedliuai/email-first-reply-wins) — 询盘助手：外贸公共邮箱 AI 值守，DeepSeek 识别新客户询盘并推送 Telegram/飞书，Docker + 网页控制台。
-- [RY-word2PDF-archiver](https://github.com/jedliuai/RY-word2PDF-archiver) — Windows 本地文档归档助手：ZIP/RAR 拖入、WPS 批量转 PDF、校验与 RAR 打包。
+- [Pharma-word2PDF-archiver](https://github.com/jedliuai/Pharma-word2PDF-archiver) — Windows 本地文档归档助手：ZIP/RAR 拖入、WPS 批量转 PDF、校验与 RAR 打包。
 - [anthropic-awesome-video-engine](https://github.com/jedliuai/anthropic-awesome-video-engine) — 手绘扁平插画风动画引擎：纯 Canvas 2D 代码渲染 60fps MP4。
+
+All open-source projects · 全部开源项目：<https://jedliuai.com/open-source/>
 
 ## Focus
 
